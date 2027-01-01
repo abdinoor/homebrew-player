@@ -1,6 +1,6 @@
 cask "sets" do
-  version "1.0.0"
-  sha256 "5947f704412d45b33891fa981d125280d0815594a3d40c52da722df192ed3d72"
+  version "1.1.0"
+  sha256 "caf0f73837321f70e6686740ddafdbe999785f734d3fcb34f7cf47806b7b53bd"
 
   url "https://github.com/abdinoor/homebrew-player/releases/download/v#{version}/Sets-#{version}.dmg"
   name "Sets"
